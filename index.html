@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#151714" />
+    <meta
+      name="description"
+      content="Browse Cyberpunk TCG tournament decks, check what you own, and estimate your build cost."
+    />
+    <title>Cyberpunk TCG Decks and Collection</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Cyberpunk TCG decks home">
+          Cyberpunk TCG <b>Decks</b>
+        </a>
+        <div class="topbar-actions">
+          <div class="currency-toggle" role="group" aria-label="Price display currency">
+            <button id="currency-eur" type="button" aria-pressed="true">€ EUR</button>
+            <button id="currency-usd" type="button" aria-pressed="false">$ USD</button>
+          </div>
+          <a
+            class="source-link"
+            href="https://cyberpunktcg.com/"
+            target="_blank"
+            rel="noreferrer"
+          >Official site <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <div class="eyebrow">Decks and collection</div>
+          <h1>Tournament decks and your collection</h1>
+          <p>Browse event lists, check which cards you own, and estimate what you still need.</p>
+        </section>
+
+        <nav class="tabs" aria-label="Main sections">
+          <button class="tab active" id="decks-tab" type="button" aria-selected="true">
+            Tournament decks
+          </button>
+          <button class="tab" id="collection-tab" type="button" aria-selected="false">
+            My collection
+            <span class="tab-count" id="collection-count">—</span>
+          </button>
+        </nav>
+
+        <div class="notice" id="notice" role="status" hidden></div>
+
+        <section class="view active" id="decks-view" aria-labelledby="decks-tab">
+          <div class="event-banner">
+            <div class="event-copy">
+              <div class="eyebrow">Tournament <span class="event-official">Official event</span></div>
+              <h2 id="event-title">Loading tournament…</h2>
+              <p id="event-meta" class="muted">Fetching the latest decklists from Cyberpunk TCG.</p>
+            </div>
+            <a id="event-source" class="event-source" href="#" target="_blank" rel="noreferrer">
+              View event <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="section-heading">
+            <div>
+              <div class="eyebrow">Event decklists</div>
+              <h2>Decks <span id="deck-total" class="heading-total">—</span></h2>
+            </div>
+            <div class="deck-tools">
+              <label class="search-box">
+                <input id="deck-search" type="search" placeholder="Search player or legend" />
+              </label>
+              <select id="rank-filter" aria-label="Filter decks">
+                <option value="all">All decks</option>
+                <option value="day2">Day 2</option>
+                <option value="top16">Top 16</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="deck-layout">
+            <div class="deck-results">
+              <div class="deck-list" id="deck-list" aria-live="polite">
+                <div class="loading-card">Connecting to the tournament feed…</div>
+              </div>
+              <button class="load-more" id="load-more" type="button" hidden>Load more decks</button>
+            </div>
+            <aside class="deck-detail" id="deck-detail" aria-live="polite">
+              <div class="detail-empty">
+                <h3>Select a deck</h3>
+                <p>Choose a list to see its cards, your missing pieces, and a build estimate.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view collection-view" id="collection-view" aria-labelledby="collection-tab" hidden>
+          <div class="collection-heading">
+            <div>
+              <div class="eyebrow">Your cards</div>
+              <h2>My collection <span class="heading-total" id="owned-summary">—</span></h2>
+              <p class="muted">Counts are saved in this browser. Add cards or change quantities anytime.</p>
+            </div>
+            <div class="collection-heading-actions">
+              <div class="collection-value">
+                <span>Value of your collection</span>
+                <strong id="collection-value">Loading…</strong>
+                <small id="collection-value-note">Reading saved prices…</small>
+              </div>
+              <div class="starter-badge">
+                <span><b>Starter decks</b><small>Embracing Power + The Heist</small></span>
+              </div>
+            </div>
+          </div>
+
+          <div class="starter-note" id="starter-note">
+            Starter-set card quantities aren’t published by the card database. We’ve added one of each unique card from both retail sets; adjust counts below to match your decks.
+          </div>
+
+          <div class="collection-search">
+            <label class="search-box collection-search-box">
+              <input id="card-search" type="search" placeholder="Search the card database to add cards…" />
+            </label>
+            <span class="search-hint">Search the official card database</span>
+          </div>
+          <div class="catalog-results" id="catalog-results" aria-live="polite"></div>
+          <div class="collection-list-heading">
+            <h3>Cards you own <span id="owned-count">0</span></h3>
+            <span class="muted" id="collection-price-heading">Snapshot unit price · EUR</span>
+          </div>
+          <div class="collection-list" id="collection-list">
+            <div class="loading-card">Loading your starter sets…</div>
+          </div>
+          <p class="price-disclaimer">
+            Prices come from the saved HTML snapshot, not a live feed. Missing prices remain blank and are flagged. The collection value uses only available prices; unpriced copies are listed separately.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <span>Community deckbuilding tool</span>
+        <span>Card and tournament data from <a href="https://cyberpunktcg.com/" target="_blank" rel="noreferrer">Cyberpunk TCG</a></span>
+      </footer>
+    </div>
+  </body>
+</html>

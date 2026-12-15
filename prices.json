@@ -1,0 +1,1451 @@
+{
+  "source": "https://ripperdeck.gg/cards",
+  "extractedAt": "2026-12-15T20:16:58+00:00",
+  "cards": [
+    {
+      "id": "wtnc-006",
+      "slug": "6th-street-recruits",
+      "name": "6th Street Recruits",
+      "usd": 0.08,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-001",
+      "slug": "adam-smasher-ender-of-legends",
+      "name": "Adam Smasher - Ender of Legends",
+      "usd": 0.96,
+      "eur": 0.98,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-041",
+      "slug": "adam-smasher-metal-over-meat",
+      "name": "Adam Smasher - Metal Over Meat",
+      "usd": 1.17,
+      "eur": 2.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-059",
+      "slug": "adrenaline-converter",
+      "name": "Adrenaline Converter",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-065",
+      "slug": "afterparty-at-lizzie-s",
+      "name": "Afterparty at Lizzie's",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-027",
+      "slug": "all-is-lost",
+      "name": "All is Lost",
+      "usd": 0.09,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-042",
+      "slug": "alt-cunningham-mother-of-daemons",
+      "name": "Alt Cunningham - Mother of Daemons",
+      "usd": 0.16,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-106",
+      "slug": "alt-cunningham-soulkiller-architect",
+      "name": "Alt Cunningham - Soulkiller Architect",
+      "usd": 0.72,
+      "eur": 0.3,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-007",
+      "slug": "animals-wrecker",
+      "name": "Animals Wrecker",
+      "usd": 0.09,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-028",
+      "slug": "appetite-for-destruction",
+      "name": "Appetite for Destruction",
+      "usd": 0.09,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-023",
+      "slug": "arasaka-emergency-radioport",
+      "name": "Arasaka Emergency Radioport",
+      "usd": 0.08,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-043",
+      "slug": "augmented-negotiators",
+      "name": "Augmented Negotiators",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-029",
+      "slug": "bonnie-and-clyde",
+      "name": "Bonnie and Clyde",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-066",
+      "slug": "bootleg-black-sapphire-show",
+      "name": "Bootleg Black Sapphire Show",
+      "usd": 0.18,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-044",
+      "slug": "caliber-totentanz-s-top-dog",
+      "name": "Caliber - Totentanz's Top Dog",
+      "usd": 0.16,
+      "eur": 0.12,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-030",
+      "slug": "carnage-at-the-colosseum",
+      "name": "Carnage at the Colosseum",
+      "usd": 0.08,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-008",
+      "slug": "chrome-fang",
+      "name": "Chrome Fang",
+      "usd": 0.06,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-131",
+      "slug": "chrome-reverie",
+      "name": "Chrome Reverie",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-076",
+      "slug": "corpo-security",
+      "name": "Corpo Security",
+      "usd": 0.1,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-097",
+      "slug": "corporate-surveillance",
+      "name": "Corporate Surveillance",
+      "usd": 0.08,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-067",
+      "slug": "cyberpsychosis",
+      "name": "Cyberpsychosis",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-327e8f40-89c0-4311-ab47-bb3f021c417e",
+      "slug": "david-martinez-built-different",
+      "name": "David Martinez - Built Different",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-024",
+      "slug": "deadman-transmitter",
+      "name": "Deadman Transmitter",
+      "usd": 0.12,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-5b9cdefa-29f4-4a3a-a426-eea46302ef60",
+      "slug": "delamain-cab",
+      "name": "Delamain Cab",
+      "usd": 0.09,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-c7eba3a0-63cb-4311-988e-d487a7c0841a",
+      "slug": "delamain-rideshare-ai",
+      "name": "Delamain - Rideshare AI",
+      "usd": 0.08,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-031",
+      "slug": "detonate",
+      "name": "Detonate",
+      "usd": 0.12,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-002",
+      "slug": "dexter-deshawn-off-the-grid",
+      "name": "Dexter DeShawn - Off the Grid",
+      "usd": 0.17,
+      "eur": 0.23,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "ths-002",
+      "slug": "dexter-deshawn-one-last-chance",
+      "name": "Dexter DeShawn - One Last Chance",
+      "usd": 11.53,
+      "eur": 11.63,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-e96d3167-5115-4c82-9b35-546cba0aaead",
+      "slug": "don-t-fear-the-reaper",
+      "name": "(Don't Fear) The Reaper",
+      "usd": 0.27,
+      "eur": 0.13,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-47756555-bc86-4cc6-8bbc-b5c2fde17fc6",
+      "slug": "dorio-gunnarsd-ttir-cold-steel",
+      "name": "Dorio Gunnarsdóttir - Cold Steel",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-036",
+      "slug": "dum-dum-maelstrom-triggerman",
+      "name": "Dum Dum - Maelstrom Triggerman",
+      "usd": 0.54,
+      "eur": 0.22,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-128",
+      "slug": "dying-night-v-s-pistol",
+      "name": "Dying Night - V's Pistol",
+      "usd": 0.12,
+      "eur": 0.08,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-009",
+      "slug": "el-sombrer-n-la-venganza-lenta",
+      "name": "El Sombrerón - La Venganza Lenta",
+      "usd": 0.11,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-077",
+      "slug": "emergency-atlus",
+      "name": "Emergency Atlus",
+      "usd": 0.08,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-107",
+      "slug": "evelyn-parker-beautiful-enigma",
+      "name": "Evelyn Parker - Beautiful Enigma",
+      "usd": 0.33,
+      "eur": 0.13,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-113",
+      "slug": "evelyn-parker-scheming-siren",
+      "name": "Evelyn Parker - Scheming Siren",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-078",
+      "slug": "field-operator",
+      "name": "Field Operator",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-132",
+      "slug": "floor-it",
+      "name": "Floor It",
+      "usd": 0.1,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-7751b719-978b-44b1-a82f-b2881d3a416e",
+      "slug": "fool-on-the-hill",
+      "name": "Fool on the Hill",
+      "usd": 0.11,
+      "eur": 0.1,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-045",
+      "slug": "gilded-mat-n",
+      "name": "Gilded Matón",
+      "usd": 0.06,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-9b3e0f37-d284-4cef-9f13-c1c641db088d",
+      "slug": "gloria-martinez-on-the-clock",
+      "name": "Gloria Martinez - On the Clock",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-060",
+      "slug": "gorilla-arms",
+      "name": "Gorilla Arms",
+      "usd": 0.15,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "eps-012",
+      "slug": "goro-takemura-hands-unclean",
+      "name": "Goro Takemura - Hands Unclean",
+      "usd": 4.8,
+      "eur": 3.92,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "eps-017",
+      "slug": "goro-takemura-losing-his-way",
+      "name": "Goro Takemura - Losing His Way",
+      "usd": 8.19,
+      "eur": 6.08,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-071",
+      "slug": "goro-takemura-vengeful-bodyguard",
+      "name": "Goro Takemura - Vengeful Bodyguard",
+      "usd": 0.24,
+      "eur": 0.16,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-032",
+      "slug": "gunpoint-diplomacy",
+      "name": "Gunpoint Diplomacy",
+      "usd": 0.09,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-61455e31-431b-4da8-b974-03ce9c8f9d25",
+      "slug": "guts-rebecca-s-carnage",
+      "name": "Guts - Rebecca's Carnage",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-7dc71978-0995-4b93-9ba3-83d1118c3c4b",
+      "slug": "hacked-corpo",
+      "name": "Hacked Corpo",
+      "usd": 0.09,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-072",
+      "slug": "hanako-arasaka-daughter-of-the-emperor",
+      "name": "Hanako Arasaka - Daughter of the Emperor",
+      "usd": 0.72,
+      "eur": 0.47,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-046",
+      "slug": "hanako-arasaka-in-a-gilded-cage",
+      "name": "Hanako Arasaka - In a Gilded Cage",
+      "usd": 0.1,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-047",
+      "slug": "heywood-ripperdoc",
+      "name": "Heywood Ripperdoc",
+      "usd": 0.1,
+      "eur": 0.1,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-033",
+      "slug": "industrial-assembly",
+      "name": "Industrial Assembly",
+      "usd": 0.13,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8e2f2d0c-0e92-4744-a510-a9c7ac371d81",
+      "slug": "jacked-in-voodoo-boy",
+      "name": "Jacked-In Voodoo Boy",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-073",
+      "slug": "jackie-welles-mama-s-favorite",
+      "name": "Jackie Welles - Mama's Favorite",
+      "usd": 0.3,
+      "eur": 0.25,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "ths-011",
+      "slug": "jackie-welles-pour-one-out-for-me",
+      "name": "Jackie Welles - Pour One Out For Me",
+      "usd": 9.75,
+      "eur": 8.75,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-048",
+      "slug": "jackie-welles-ride-or-die-choom",
+      "name": "Jackie Welles - Ride or Die Choom",
+      "usd": 2.86,
+      "eur": 3.98,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-010",
+      "slug": "japantown-jonin",
+      "name": "Japantown Jonin",
+      "usd": 0.09,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-011",
+      "slug": "johnny-silverhand-never-stop-fighting",
+      "name": "Johnny Silverhand - Never Stop Fighting",
+      "usd": 13.65,
+      "eur": 18.55,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-003",
+      "slug": "johnny-silverhand-rocking-renegade",
+      "name": "Johnny Silverhand - Rocking Renegade",
+      "usd": 12.18,
+      "eur": 15.71,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8d0ad645-ac9a-4ecb-93d0-4c2061a4c477",
+      "slug": "judy-lvarez-braindance-maestro",
+      "name": "Judy Álvarez - Braindance Maestro",
+      "usd": 0.89,
+      "eur": 0.41,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-dcfe8370-9abf-4395-b50b-efea505609ba",
+      "slug": "judy-lvarez-nothing-to-doubt",
+      "name": "Judy Álvarez - Nothing to Doubt",
+      "usd": 2.78,
+      "eur": 6.19,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-037",
+      "slug": "kerry-eurodyne-axe-attitude-audience",
+      "name": "Kerry Eurodyne - Axe, Attitude, Audience",
+      "usd": 0.22,
+      "eur": 0.16,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-012",
+      "slug": "kerry-eurodyne-the-last-rockerboy",
+      "name": "Kerry Eurodyne - The Last Rockerboy",
+      "usd": 0.12,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-061",
+      "slug": "kiroshi-optics",
+      "name": "Kiroshi Optics",
+      "usd": 0.14,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-013",
+      "slug": "la-llorona-ghost-of-the-past",
+      "name": "La Llorona - Ghost of the Past",
+      "usd": 0.13,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-14a0b813-d5e3-46e6-a001-aebbd3a95f11",
+      "slug": "les-l-mens",
+      "name": "Les Élémens",
+      "usd": 0.18,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-068",
+      "slug": "live-with-the-aftermath",
+      "name": "Live with the Aftermath",
+      "usd": 0.13,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-117",
+      "slug": "lizzy-wizzy-delicate-weapon",
+      "name": "Lizzy Wizzy - Delicate Weapon",
+      "usd": 0.28,
+      "eur": 0.14,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-bff3a9c8-2b3b-4392-afa9-36bf3e6a4200",
+      "slug": "lucyna-kushinada-arasaka-prodigy",
+      "name": "Lucyna Kushinada - Arasaka Prodigy",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-9b4231da-b5e9-44ee-9de9-75ba6a6e6de6",
+      "slug": "lucyna-kushinada-fresh-beginnings",
+      "name": "Lucyna Kushinada - Fresh Beginnings",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-049",
+      "slug": "maelstrom-goons",
+      "name": "Maelstrom Goons",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-43e5568f-a609-4eff-8502-e81ba9134d2c",
+      "slug": "maelstrom-zealots",
+      "name": "Maelstrom Zealots",
+      "usd": 0.1,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-118",
+      "slug": "maman-brigitte-spirit-of-death",
+      "name": "Maman Brigitte - Spirit of Death",
+      "usd": 0.12,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-062",
+      "slug": "mandibular-upgrade",
+      "name": "Mandibular Upgrade",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-025",
+      "slug": "mantis-blades",
+      "name": "Mantis Blades",
+      "usd": 0.13,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-f1fa787d-e936-42a8-b42f-14999e722793",
+      "slug": "maxtac-av",
+      "name": "MaxTac AV",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-060f0c56-cbb7-45fd-a0cd-9c7b9d0f8103",
+      "slug": "maxtac-heavy",
+      "name": "MaxTac Heavy",
+      "usd": 0.1,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-22b276f4-7cf6-4b14-a220-8368a0839287",
+      "slug": "maxtac-squadron",
+      "name": "MaxTac Squadron",
+      "usd": 0.11,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-050",
+      "slug": "maxtac-suppression-team",
+      "name": "MaxTac Suppression Team",
+      "usd": 0.11,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-ef9f2959-de87-4a54-be45-5c9dcc507aba",
+      "slug": "memory-relapse",
+      "name": "Memory Relapse",
+      "usd": 0.22,
+      "eur": 0.08,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-014",
+      "slug": "meredith-stout-stone-cold-corpo",
+      "name": "Meredith Stout - Stone Cold Corpo",
+      "usd": 0.71,
+      "eur": 0.19,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "eps-003",
+      "slug": "minotaur",
+      "name": "Minotaur",
+      "usd": 5.38,
+      "eur": 5.11,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-119",
+      "slug": "misty-olszewski-mender-of-broken-spirits",
+      "name": "Misty Olszewski - Mender of Broken Spirits",
+      "usd": 0.16,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-120",
+      "slug": "modded-kusanagi",
+      "name": "Modded Kusanagi",
+      "usd": 0.09,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-3bd6767b-ef0c-47dd-9f47-d00112a74111",
+      "slug": "modded-muramasa",
+      "name": "Modded Muramasa",
+      "usd": 0.08,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-122",
+      "slug": "mox-inciters",
+      "name": "Mox Inciters",
+      "usd": 0.12,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "ths-015",
+      "slug": "mt0d12-flathead",
+      "name": "MT0D12 Flathead",
+      "usd": 4.51,
+      "eur": 5.5,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-038",
+      "slug": "muamar-reyes-el-capit-n",
+      "name": "Muamar Reyes - El Capitán",
+      "usd": 0.38,
+      "eur": 0.24,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-083",
+      "slug": "nadia-fighting-through-grief",
+      "name": "Nadia - Fighting Through Grief",
+      "usd": 0.14,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-07f119d6-8fb2-4b23-9862-818a7e941010",
+      "slug": "netwatch-netdriver",
+      "name": "NetWatch Netdriver",
+      "usd": 0.21,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-70c7f11e-e41d-44f2-b5cd-e8568915d6ac",
+      "slug": "nocturne-op55-n1",
+      "name": "Nocturne OP55 N1",
+      "usd": 0.28,
+      "eur": 0.17,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-015",
+      "slug": "octant",
+      "name": "Octant",
+      "usd": 0.1,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-051",
+      "slug": "offduty-malfini",
+      "name": "Offduty Malfini",
+      "usd": 0.11,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-034",
+      "slug": "over-the-edge",
+      "name": "Over the Edge",
+      "usd": 0.11,
+      "eur": 0.02,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-093",
+      "slug": "overwatch-panam-s-gift",
+      "name": "Overwatch - Panam's Gift",
+      "usd": 2.99,
+      "eur": 4.26,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-b43f5006-7388-4189-81ff-343b5428305b",
+      "slug": "pacifica-netrunner",
+      "name": "Pacifica Netrunner",
+      "usd": 0.09,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-c7f0583f-2493-4e1f-9967-977bc0c6fa15",
+      "slug": "padre-man-of-the-cross",
+      "name": "Padre - Man of the Cross",
+      "usd": 0.42,
+      "eur": 0.2,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-075",
+      "slug": "panam-palmer-nomad-cavalry",
+      "name": "Panam Palmer - Nomad Cavalry",
+      "usd": 0.42,
+      "eur": 0.34,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-9231f9ff-1ba5-4c4f-bd78-70e0780b58e5",
+      "slug": "panam-palmer-strength-through-family",
+      "name": "Panam Palmer - Strength Through Family",
+      "usd": 4.76,
+      "eur": 8.64,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8570122a-52aa-4a6b-8d72-4c8848df0f9b",
+      "slug": "peace-offering",
+      "name": "Peace Offering",
+      "usd": 0.26,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-086",
+      "slug": "pepe-najarro-working-doubles",
+      "name": "Pepe Najarro - Working Doubles",
+      "usd": 0.28,
+      "eur": 0.16,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-123",
+      "slug": "placide-voodoo-sentinel",
+      "name": "Placide - Voodoo Sentinel",
+      "usd": 0.19,
+      "eur": 0.15,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-124",
+      "slug": "psycho-squad",
+      "name": "Psycho Squad",
+      "usd": 0.11,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-3b1d0570-bb8e-4ea5-9ec7-c698d9c9f94d",
+      "slug": "pyramid-song",
+      "name": "Pyramid Song",
+      "usd": 0.27,
+      "eur": 0.15,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-6b360e67-f215-4f28-8532-c190bee07c70",
+      "slug": "rebecca-guns-and-giggles",
+      "name": "Rebecca - Guns and Giggles",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-f625d2ac-3007-48f4-82b3-b521fc11a172",
+      "slug": "rebecca-having-a-moment",
+      "name": "Rebecca - Having a Moment",
+      "usd": 207.42,
+      "eur": 152.56,
+      "usdFrom": true,
+      "eurFrom": true
+    },
+    {
+      "id": "official-fb096d3f-48eb-47c0-a065-81b39691e12f",
+      "slug": "reboot-optics",
+      "name": "Reboot Optics",
+      "usd": 0.11,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-087",
+      "slug": "riding-nomad",
+      "name": "Riding Nomad",
+      "usd": 0.19,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-ce570725-0de7-438a-a9c8-33074a7180ba",
+      "slug": "riot-shield",
+      "name": "Riot Shield",
+      "usd": 0.2,
+      "eur": 0.11,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-5d795b32-9ad8-4c94-abd4-d01e389db389",
+      "slug": "rita-wheeler-no-stupid-questions",
+      "name": "Rita Wheeler - No Stupid Questions",
+      "usd": 0.26,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-039",
+      "slug": "river-ward-detective-on-the-hunt",
+      "name": "River Ward - Detective on the Hunt",
+      "usd": 0.86,
+      "eur": 0.53,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-052",
+      "slug": "rockn-rockerboy",
+      "name": "Rockn' Rockerboy",
+      "usd": 0.11,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-040",
+      "slug": "rogue-amendiares-preem-solo",
+      "name": "Rogue Amendiares - Preem Solo",
+      "usd": 0.28,
+      "eur": 0.22,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-3193a6bd-3e99-4501-9c5c-8d5ea32c779c",
+      "slug": "rogue-amendiares-queen-of-the-afterlife",
+      "name": "Rogue Amendiares - Queen of the Afterlife",
+      "usd": 0.97,
+      "eur": 1.14,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-016",
+      "slug": "royce-don-t-call-me-simon",
+      "name": "Royce - Don't Call Me Simon",
+      "usd": 0.16,
+      "eur": 0.08,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-004",
+      "slug": "royce-psycho-on-the-edge",
+      "name": "Royce - Psycho on the Edge",
+      "usd": 0.21,
+      "eur": 0.15,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-017",
+      "slug": "ruthless-lowlife",
+      "name": "Ruthless Lowlife",
+      "usd": 0.11,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "eps-013",
+      "slug": "saburo-arasaka-stubborn-patriarch",
+      "name": "Saburo Arasaka - Stubborn Patriarch",
+      "usd": 4.3,
+      "eur": 4.98,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-069",
+      "slug": "safety-override",
+      "name": "Safety Override",
+      "usd": 0.11,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-088",
+      "slug": "sandayu-oda-hanako-s-guardian",
+      "name": "Sandayu Oda - Hanako's Guardian",
+      "usd": 0.16,
+      "eur": 0.09,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-095",
+      "slug": "sandevistan",
+      "name": "Sandevistan",
+      "usd": 0.29,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-2647f881-5a7e-4ffb-b231-6574dc531f43",
+      "slug": "sasha-yakovleva-won-t-let-you-down",
+      "name": "Sasha Yakovleva - Won't Let You Down",
+      "usd": 7.73,
+      "eur": 12.74,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-026",
+      "slug": "satori-sword-of-saburo",
+      "name": "Satori - Sword of Saburo",
+      "usd": 0.18,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-089",
+      "slug": "saul-bright-stormrider",
+      "name": "Saul Bright - Stormrider",
+      "usd": 0.2,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-018",
+      "slug": "screw-lovelorn-fool",
+      "name": "Screw - Lovelorn Fool",
+      "usd": 0.1,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-053",
+      "slug": "secondhand-bombus",
+      "name": "Secondhand Bombus",
+      "usd": 0.17,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-035",
+      "slug": "shattered-memories",
+      "name": "Shattered Memories",
+      "usd": 0.11,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-054",
+      "slug": "sketchy-ripper",
+      "name": "Sketchy Ripper",
+      "usd": 0.14,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-019",
+      "slug": "swordwise-huscle",
+      "name": "Swordwise Huscle",
+      "usd": 0.1,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-4277845b-1209-46df-8353-8fd36f56148a",
+      "slug": "synapse-burnout",
+      "name": "Synapse Burnout",
+      "usd": 0.15,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-055",
+      "slug": "t-bug-amateur-philosopher",
+      "name": "T-Bug - Amateur Philosopher",
+      "usd": 0.09,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-103",
+      "slug": "take-control",
+      "name": "Take Control",
+      "usd": 0.22,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-576f82ff-3c4d-4637-aa91-2773de43bbc8",
+      "slug": "tetratronic-rippler",
+      "name": "Tetratronic Rippler",
+      "usd": 0.11,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-070",
+      "slug": "the-heist",
+      "name": "The Heist",
+      "usd": 0.13,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-063",
+      "slug": "the-relic-experimental-biochip",
+      "name": "The Relic - Experimental Biochip",
+      "usd": 2.36,
+      "eur": 2.61,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-573a88e9-ac01-4402-8e3d-2420dc4ca949",
+      "slug": "three-mouths-one-desire",
+      "name": "Three Mouths, One Desire",
+      "usd": 0.13,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-15920617-a06f-4302-9dfb-c85d3470c7eb",
+      "slug": "towerfall",
+      "name": "Towerfall",
+      "usd": 6.5,
+      "eur": 10.7,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-056",
+      "slug": "trauma-team-operatives",
+      "name": "Trauma Team Operatives",
+      "usd": 0.13,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-70a2a18e-05c2-4a49-9236-e33b2c9819a5",
+      "slug": "trust-no-one",
+      "name": "Trust No One",
+      "usd": 0.13,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-28267ce7-17dc-42c4-b8c4-4235a7f3c3df",
+      "slug": "tyger-s-whisper",
+      "name": "Tyger's Whisper",
+      "usd": 0.08,
+      "eur": 0.08,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-b21f86a3-cb77-44a3-bf94-4c5e068ac2c8",
+      "slug": "unlikely-bond",
+      "name": "Unlikely Bond",
+      "usd": 0.1,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "ths-012",
+      "slug": "v-corporate-exile",
+      "name": "V - Corporate Exile",
+      "usd": 2.62,
+      "eur": 7.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-020",
+      "slug": "v-roamer-of-the-badlands",
+      "name": "V - Roamer of the Badlands",
+      "usd": 1.04,
+      "eur": 1.36,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-005a",
+      "slug": "v-streetkid",
+      "name": "V - Streetkid",
+      "usd": 0.3,
+      "eur": 0.21,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-021",
+      "slug": "valentino-guerrera",
+      "name": "Valentino Guerrera",
+      "usd": 0.12,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-091",
+      "slug": "valentino-street-racer",
+      "name": "Valentino Street Racer",
+      "usd": 0.13,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-057",
+      "slug": "viktor-vektor-drop-your-illusions",
+      "name": "Viktor Vektor - Drop Your Illusions",
+      "usd": 0.94,
+      "eur": 1.36,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "ths-001",
+      "slug": "viktor-vektor-sit-down-and-relax",
+      "name": "Viktor Vektor - Sit Down and Relax",
+      "usd": 3.02,
+      "eur": 3.34,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-058",
+      "slug": "viktor-vektor-you-might-feel-a-little-pinch",
+      "name": "Viktor Vektor - You Might Feel a Little Pinch",
+      "usd": 0.13,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8f7a7d0b-5935-4732-a9ba-76b19467d5a0",
+      "slug": "wakako-okada-peace-and-harmony",
+      "name": "Wakako Okada - Peace and Harmony",
+      "usd": 0.18,
+      "eur": 0.14,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-63821536-cdf5-4347-812a-0bf72d727596",
+      "slug": "we-gotta-live-together",
+      "name": "We Gotta Live Together",
+      "usd": 0.08,
+      "eur": 0.05,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-5801d086-7e87-4645-95e2-68239230098d",
+      "slug": "westbrook-netrunner",
+      "name": "Westbrook Netrunner",
+      "usd": 0.06,
+      "eur": 0.03,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-54f0308f-8fb2-4861-a414-c15ca24426c3",
+      "slug": "wild-in-the-streets",
+      "name": "Wild in the Streets",
+      "usd": 0.14,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8ba2fcd7-d5a9-4d4b-a08d-e071d69d555e",
+      "slug": "wired-reaver",
+      "name": "Wired Reaver",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-092",
+      "slug": "wraith-marauders",
+      "name": "Wraith Marauders",
+      "usd": 0.1,
+      "eur": 0.06,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "eps-001",
+      "slug": "yorinobu-arasaka-embracing-destruction",
+      "name": "Yorinobu Arasaka - Embracing Destruction",
+      "usd": 3.07,
+      "eur": 4.77,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-022",
+      "slug": "yorinobu-arasaka-steel-dragon",
+      "name": "Yorinobu Arasaka - Steel Dragon",
+      "usd": 0.74,
+      "eur": 0.39,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-8b8bcfcd-37c8-4bca-8c25-17a3b3363349",
+      "slug": "zetatech-berserk",
+      "name": "Zetatech Berserk",
+      "usd": 0.1,
+      "eur": 0.04,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "wtnc-064",
+      "slug": "zetatech-faceplate",
+      "name": "Zetatech Faceplate",
+      "usd": 0.14,
+      "eur": 0.07,
+      "usdFrom": false,
+      "eurFrom": false
+    },
+    {
+      "id": "official-2ef0899e-916a-4d3d-9f4a-e53691e80306",
+      "slug": "zhuo-maine-s-answer",
+      "name": "Zhuo - Maine's Answer",
+      "usd": null,
+      "eur": null,
+      "usdFrom": false,
+      "eurFrom": false
+    }
+  ],
+  "summary": {
+    "cards": 160,
+    "usdPriced": 151,
+    "eurPriced": 151
+  }
+}

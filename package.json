@@ -1,0 +1,11 @@
+{
+  "name": "cyberpunk-tcg-deck-browser",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "extract-prices": "python3 scripts/extract_prices.py",
+    "build:pages": "node scripts/build-pages.mjs",
+    "test": "node --test && python3 -m unittest discover -s test -p 'test_*.py'"
+  }
+}
