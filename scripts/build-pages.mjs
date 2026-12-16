@@ -6,6 +6,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const output = resolve(root, "dist");
 const publicFiles = [
   "app.js",
+  "cardmarket-export.js",
   "deck-pricing.js",
   "index.html",
   "prices.json",

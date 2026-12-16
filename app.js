@@ -3,6 +3,7 @@ import {
   createPriceIndex,
   findSnapshotPrice,
 } from "./deck-pricing.js";
+import { formatCardmarketList } from "./cardmarket-export.js";
 
 const API_BASE = "https://api.netdeck.gg/api";
 const EVENT_ID = "0ba4389b-4990-4d9c-832f-42d7ccf80411";
@@ -390,8 +391,10 @@ async function selectDeck(deckSummary) {
 }
 
 function renderDeckDetail(deck) {
+  const deckCards = uniqueDeckCards(deck);
+  const cardmarketList = formatCardmarketList(deckCards, state.collection);
   const totals = calculateDeckPriceTotals(
-    uniqueDeckCards(deck),
+    deckCards,
     state.collection,
     state.priceIndex,
   );
@@ -500,9 +503,26 @@ function renderDeckDetail(deck) {
         <strong class="${hasUnpricedOwned ? "estimate-unknown " : ""}">${escapeHtml(formatPrice(ownedPrice, ownedPriceFrom))}</strong>
       </div>
     </div>
+    ${cardmarketList ? `<button class="cardmarket-export" type="button" data-cardmarket-export>Download Cardmarket list (.txt)</button>` : ""}
   </div>
   ${zones || `<div class="empty-state">No card zones were provided for this deck.</div>`}
   <div class="detail-footer"><b>${priceSource}:</b> ${escapeHtml(priceNote)} Still needed subtracts owned copies; value owned uses the same snapshot prices.</div>`;
+}
+
+function downloadCardmarketList(deck) {
+  const contents = formatCardmarketList(uniqueDeckCards(deck), state.collection);
+  if (!contents) return;
+  const filename = String(deck.name || "deck")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "") || "deck";
+  const url = URL.createObjectURL(new Blob([contents], { type: "text/plain;charset=utf-8" }));
+  const link = document.createElement("a");
+  link.href = url;
+  link.download = `${filename}-needed-cards.txt`;
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 0);
 }
 
 async function loadStarterSets() {
@@ -674,6 +694,10 @@ elements.deckList.addEventListener("click", (event) => {
   if (!button) return;
   const deck = state.decks.find((item) => item.id === button.dataset.deckId);
   if (deck) void selectDeck(deck);
+});
+elements.deckDetail.addEventListener("click", (event) => {
+  if (!event.target.closest("[data-cardmarket-export]")) return;
+  if (state.selectedDeck?.zones) downloadCardmarketList(state.selectedDeck);
 });
 elements.collectionList.addEventListener("click", (event) => {
   const button = event.target.closest("[data-quantity-id]");

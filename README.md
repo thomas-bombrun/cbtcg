@@ -37,6 +37,7 @@ Rerun `npm run extract-prices` after replacing `prices.html` with a newer saved 
 
 - Loads the selected tournament and its decklists from the Cyberpunk TCG public API.
 - Searches and filters tournament decks, provides an official Cyberpunk TCG link for each list, and shows a selected deck's card zones and price totals.
+- Downloads the selected deck's needed cards as a Cardmarket-ready plain-text list (`quantity Card name`), excluding owned copies and printing details.
 - Seeds the collection from the Embracing Power and The Heist retail starter-set card catalogs.
 - Lets you change owned quantities and search the official card catalog to add cards.
 - Saves collection counts in browser storage.
